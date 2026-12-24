@@ -98,9 +98,9 @@ curl -sSL https://rvm.io/pkuczynski.asc | gpg --import -
 \curl -sSL https://get.rvm.io | bash -s stable
 source ~/.rvm/scripts/rvm
 sudo apt update
-rvm install 3.4.8
+rvm install 4.0.10
 rvm docs generate-ri
-rvm --default use 3.4.8
+rvm --default use 4.0.10
 rvm gemset create dev
 rvm gemset use dev
 gem install bundler
